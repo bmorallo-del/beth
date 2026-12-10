@@ -11,7 +11,7 @@ async function bootstrap() {
   app.enableCors({
     origin: [
       'http://localhost:3000',
-      // Add your deployed Vercel URL here once live, e.g. 'https://your-app.vercel.app'
+      'https://food-ordering-system-dqt7.vercel.app',
     ],
     methods: ['GET', 'HEAD', 'PUT', 'PATCH', 'POST', 'DELETE', 'OPTIONS'],
     allowedHeaders: ['Content-Type', 'Authorization'],
@@ -26,4 +26,4 @@ async function bootstrap() {
   console.log(`Server listening on http://localhost:${port}`);
 }
 
-bootstrap();    
+bootstrap();
